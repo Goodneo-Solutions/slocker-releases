@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ca.superroute",
+    "module": "slocker-customer-kotlin",
+    "version": "0.2.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "sapp",
+          "version": {
+            "requires": "0.2.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "slocker-customer-kotlin-0.2.8.jar",
+          "url": "slocker-customer-kotlin-0.2.8.jar",
+          "size": 13965,
+          "sha512": "3bd12880482dae9c053adcc42b6111fd372ab075178f99c4cc5743daee08adb6ca5242aa9fd87083f0276a98a40e6a83d3bf17f37adb69f6130b2f3640bbb0f3",
+          "sha256": "955239886f9cbc8833135c6e174e51736669fca551b9401d08568f5ead7f9716",
+          "sha1": "fe6cc7c9ad379077a6f39aec4efd5ad00c9f58c1",
+          "md5": "0393480a028b38580bf4b63b6e052f57"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "sapp",
+          "version": {
+            "requires": "0.2.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "slocker-customer-kotlin-0.2.8.jar",
+          "url": "slocker-customer-kotlin-0.2.8.jar",
+          "size": 13965,
+          "sha512": "3bd12880482dae9c053adcc42b6111fd372ab075178f99c4cc5743daee08adb6ca5242aa9fd87083f0276a98a40e6a83d3bf17f37adb69f6130b2f3640bbb0f3",
+          "sha256": "955239886f9cbc8833135c6e174e51736669fca551b9401d08568f5ead7f9716",
+          "sha1": "fe6cc7c9ad379077a6f39aec4efd5ad00c9f58c1",
+          "md5": "0393480a028b38580bf4b63b6e052f57"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "slocker-customer-kotlin-0.2.8-sources.jar",
+          "url": "slocker-customer-kotlin-0.2.8-sources.jar",
+          "size": 4932,
+          "sha512": "8d7e8b9cdf4ad4b839806526f709f45ffdb4d4a62b596ef772cd9d19a692f16035db685f8f97070fd8614e176be36e4e427c37a8e4777fb2c7364635e916db3b",
+          "sha256": "acff9ff3a09db68e4611d21d311d037e141e87d2830785dc52f76d0d04d0d711",
+          "sha1": "dc02bded189dd31393426e3351dcda6ad1222a15",
+          "md5": "ac78e3e977ab1bbf475f0ce11f042f60"
+        }
+      ]
+    }
+  ]
+}
