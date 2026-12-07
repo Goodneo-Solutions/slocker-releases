@@ -40,6 +40,7 @@ var lockerOperations = func() map[string]sapp.Operation {
 	m["platformAppLockerShopOrders"] = sapp.Operation{Method: "GET", Path: "/app/v1/locker-shop/orders", Auth: sapp.AuthToken, Query: []string{"scope", "page", "per_page"}, Body: sapp.BodyNone}
 	m["platformAppLockerShopRecordInterest"] = sapp.Operation{Method: "POST", Path: "/app/v1/locker-shop/interest", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyJSON}
 	m["platformAppLockerShopRefundRequest"] = sapp.Operation{Method: "POST", Path: "/app/v1/locker-shop/orders/{id}/refund-request", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyNone}
+	m["platformAppLockerStorageCabinetSizes"] = sapp.Operation{Method: "GET", Path: "/app/v1/locker-storage/cabinet-sizes", Auth: sapp.AuthToken, Query: []string{"code"}, Body: sapp.BodyNone}
 	m["platformAppLockerStorageClaim"] = sapp.Operation{Method: "POST", Path: "/app/v1/locker-storage/rentals/claim", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyJSON}
 	m["platformAppLockerStorageDelivery"] = sapp.Operation{Method: "POST", Path: "/app/v1/locker-storage/rentals/{id}/delivery", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyJSON}
 	m["platformAppLockerStorageKeep"] = sapp.Operation{Method: "POST", Path: "/app/v1/locker-storage/rentals/{id}/keep", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyNone}
@@ -51,6 +52,7 @@ var lockerOperations = func() map[string]sapp.Operation {
 	m["platformAppLockerStorageResendCode"] = sapp.Operation{Method: "POST", Path: "/app/v1/locker-storage/rentals/{id}/resend-code", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyNone}
 	m["platformAppLockerStorageReturnTime"] = sapp.Operation{Method: "POST", Path: "/app/v1/locker-storage/rentals/{id}/return-time", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyJSON}
 	m["platformAppLockerStorageShipment"] = sapp.Operation{Method: "POST", Path: "/app/v1/locker-storage/rentals/{id}/shipment", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyJSON}
+	m["platformAppLockerStorageStart"] = sapp.Operation{Method: "POST", Path: "/app/v1/locker-storage/rentals/start", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyJSON}
 	m["platformAppPickup"] = sapp.Operation{Method: "GET", Path: "/app/v1/pickups/{deliveryId}", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyNone}
 	m["platformAppPickupPreferences"] = sapp.Operation{Method: "GET", Path: "/app/v1/pickups/preferences", Auth: sapp.AuthToken, Query: []string{}, Body: sapp.BodyNone}
 	m["platformAppPickups"] = sapp.Operation{Method: "GET", Path: "/app/v1/pickups", Auth: sapp.AuthToken, Query: []string{"status", "per_page", "page"}, Body: sapp.BodyNone}
@@ -437,6 +439,17 @@ func (a *LockerAPI) PlatformAppLockerShopRefundRequest(ctx context.Context, p Pl
 	return a.call(ctx, lockerOperations["platformAppLockerShopRefundRequest"], map[string]any{"id": p.Id}, nil, nil, opts...)
 }
 
+// PlatformAppLockerStorageCabinetSizesParams are the parameters of LockerAPI.PlatformAppLockerStorageCabinetSizes.
+type PlatformAppLockerStorageCabinetSizesParams struct {
+	// Code is "code" (query, required. The code shown on the cabinet screen.)
+	Code string
+}
+
+// PlatformAppLockerStorageCabinetSizes — GET /app/v1/locker-storage/cabinet-sizes — Free compartment sizes at a cabinet
+func (a *LockerAPI) PlatformAppLockerStorageCabinetSizes(ctx context.Context, p PlatformAppLockerStorageCabinetSizesParams, opts ...sapp.CallOption) (any, error) {
+	return a.call(ctx, lockerOperations["platformAppLockerStorageCabinetSizes"], map[string]any{"code": p.Code}, nil, nil, opts...)
+}
+
 // PlatformAppLockerStorageClaimParams are the parameters of LockerAPI.PlatformAppLockerStorageClaim.
 type PlatformAppLockerStorageClaimParams struct {
 	// Body is the request body (required).
@@ -577,6 +590,17 @@ type PlatformAppLockerStorageShipmentParams struct {
 // PlatformAppLockerStorageShipment — POST /app/v1/locker-storage/rentals/{id}/shipment — Ship the bag with a carrier or courier
 func (a *LockerAPI) PlatformAppLockerStorageShipment(ctx context.Context, p PlatformAppLockerStorageShipmentParams, opts ...sapp.CallOption) (any, error) {
 	return a.call(ctx, lockerOperations["platformAppLockerStorageShipment"], map[string]any{"id": p.Id}, p.Body, nil, opts...)
+}
+
+// PlatformAppLockerStorageStartParams are the parameters of LockerAPI.PlatformAppLockerStorageStart.
+type PlatformAppLockerStorageStartParams struct {
+	// Body is the request body (required).
+	Body map[string]any
+}
+
+// PlatformAppLockerStorageStart — POST /app/v1/locker-storage/rentals/start — Start stored luggage at a cabinet
+func (a *LockerAPI) PlatformAppLockerStorageStart(ctx context.Context, p PlatformAppLockerStorageStartParams, opts ...sapp.CallOption) (any, error) {
+	return a.call(ctx, lockerOperations["platformAppLockerStorageStart"], map[string]any{}, p.Body, nil, opts...)
 }
 
 // PlatformAppPickupParams are the parameters of LockerAPI.PlatformAppPickup.
