@@ -1,3 +1,13 @@
+# 0.2.10
+
+## SDK
+
+### Operator side
+- **Empty a smart drop's bin by hand**: `smartLockerManageCollectionEmpty` (`collection/empty`) completes a collection without scanning each parcel: every parcel recorded in the bin is marked as taken out and the counter is set to 0; `emptyCollection` on the operator kit's repository, with the answer as `SmartDropCollectionEmptied`. Needs Superroute 9.58.5.
+
+### Every other package
+- **Version 0.2.10**: the carrier side, the customer side and the UI kits behave as in 0.2.9.
+
 # 0.2.9
 
 ## SDK

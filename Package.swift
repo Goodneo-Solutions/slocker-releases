@@ -11,8 +11,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SLocker",
-            url: "https://github.com/Goodneo-Solutions/slocker-releases/releases/download/0.2.9/SLocker.xcframework.zip",
-            checksum: "85c7713c540c2aa977682f6ecef2f8e86694cb9024d388bbdb35d95d17884d1f"
+            url: "https://github.com/Goodneo-Solutions/slocker-releases/releases/download/0.2.10/SLocker.xcframework.zip",
+            checksum: "c8316f2f1a581392d10f161df4cc98643ee8a4d232a9ab17f3fbf70ddb0a848a"
         ),
     ]
 )
