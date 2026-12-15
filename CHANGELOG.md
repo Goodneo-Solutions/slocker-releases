@@ -1,3 +1,15 @@
+# 0.2.11
+
+## SDK
+
+### Operator side
+- **Parcels moved to storage**: an operator records that a resident parcel or an ordinary parcel was taken out of its compartment and where it is kept, with the date and time (`residentParcelMoveToStorage`, `moveToStorage` on the operator kit's repository). The parcel stays not collected and its fee continues by the location's fee schedule.
+- **Record of a parcel's fee**: the steps of a parcel's fee — each stage reached, the move to storage, payments and collection — read with `residentParcelFeeTimeline` and `feeTimeline`.
+- **Needs the Superroute release with staged overdue fees**: on an older server both calls are refused.
+
+### Every other package
+- **Version 0.2.11**: the carrier side, the customer side and the UI kits behave as in 0.2.10.
+
 # 0.2.10
 
 ## SDK

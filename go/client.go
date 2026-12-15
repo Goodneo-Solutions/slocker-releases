@@ -19,7 +19,7 @@ import (
 )
 
 // Version is the SDK version.
-const Version = "0.2.10"
+const Version = "0.2.11"
 
 // DefaultBaseURL is the production API host.
 const DefaultBaseURL = "https://api.superroute.ca"

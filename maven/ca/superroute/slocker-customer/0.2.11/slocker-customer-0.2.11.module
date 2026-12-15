@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ca.superroute",
+    "module": "slocker-customer",
+    "version": "0.2.11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "sapp-java",
+          "version": {
+            "requires": "0.2.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "slocker-customer-0.2.11.jar",
+          "url": "slocker-customer-0.2.11.jar",
+          "size": 7757,
+          "sha512": "1367eae7dd354b9214b49606ec76a9f977675ed21d5cb34a9858f8d643d9404ff15cd6f38cfc0c7ab76d77ae6ac21d89549e10cf122bd4df6350ae3d9dae81f8",
+          "sha256": "f2c589461e20a1ed7a533c018e77514d1b2dbaf6c5fa9757752fcd799749e952",
+          "sha1": "0a5cb0549259b1230d653d4861bf7099dde0e1e1",
+          "md5": "75fc10fe7e68eecca3f8fab9bb86b0d8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "sapp-java",
+          "version": {
+            "requires": "0.2.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "slocker-customer-0.2.11.jar",
+          "url": "slocker-customer-0.2.11.jar",
+          "size": 7757,
+          "sha512": "1367eae7dd354b9214b49606ec76a9f977675ed21d5cb34a9858f8d643d9404ff15cd6f38cfc0c7ab76d77ae6ac21d89549e10cf122bd4df6350ae3d9dae81f8",
+          "sha256": "f2c589461e20a1ed7a533c018e77514d1b2dbaf6c5fa9757752fcd799749e952",
+          "sha1": "0a5cb0549259b1230d653d4861bf7099dde0e1e1",
+          "md5": "75fc10fe7e68eecca3f8fab9bb86b0d8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "slocker-customer-0.2.11-sources.jar",
+          "url": "slocker-customer-0.2.11-sources.jar",
+          "size": 6193,
+          "sha512": "c4253b6a0b75d40554d34b98e9f3205f6c1f2c1762c5566e449cf0f2a0e39639031e10e75ebc67d7b00e28ac9f9a57622d1fc960cb0350ad2a3f510e9eeb7f87",
+          "sha256": "2b43fd21e4f0926990e761ff6b027688a50194fef7c7dd2824bd768665232fd8",
+          "sha1": "0e9241b0851e34f18cdf410c0a0bae1ff0d25347",
+          "md5": "3c9299c469126e862c333e6e2bab51ed"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "slocker-customer-0.2.11-javadoc.jar",
+          "url": "slocker-customer-0.2.11-javadoc.jar",
+          "size": 108684,
+          "sha512": "9d3d829122178863f6db977096acb464cff4c5f0309295a27622ce1061b27ce019a5a4dcd6dde5e2b982d1d39db1c3e35f1ff61c9d471497d7dfc3f152b9a92d",
+          "sha256": "0b749104d658c644b1c53b62c7e71ceca772d77b8c0b16ad8a5a5a25f9b1f902",
+          "sha1": "486ab7c5d76199b5863c513dbe596e50627e78be",
+          "md5": "c0fa0f8b83d5a53075cb30e827bba081"
+        }
+      ]
+    }
+  ]
+}
