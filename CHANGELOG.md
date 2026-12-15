@@ -1,3 +1,15 @@
+# 0.2.12
+
+## SDK
+
+### Operator side
+- **Product entry with a photo**: an operator photographs an item and enters its category, size, name, description, price and quantity; the SKU follows the client's code rule and is shown before saving, the barcode is the SKU unless one is scanned, and the item can go straight onto a store's menu with its stock (`ProductEntryRepository`, `ProductEntryScreen`). A retried save never makes a second item.
+- **Stickers**: one item's sticker or a batch of recent items, as a PDF or for label printers in ZPL, handed to the host app to print.
+- **Needs the Superroute release with product entry**: on an older server the entry is not offered.
+
+### Every other package
+- **Version 0.2.12**: the carrier side, the customer side and the UI kits behave as in 0.2.11.
+
 # 0.2.11
 
 ## SDK

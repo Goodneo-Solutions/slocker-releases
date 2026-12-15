@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ca.superroute",
+    "module": "slocker-android",
+    "version": "0.2.12",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "slocker",
+          "version": {
+            "requires": "0.2.12"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "slocker-android-0.2.12.jar",
+          "url": "slocker-android-0.2.12.jar",
+          "size": 20854,
+          "sha512": "f3549157b254793fad6021411322aa87bd37d36e94c0aa3dc256994554f9d424be5ef53d25b946e4f0e0aa34d744393269aaac79ca700691ab5b4f158da29840",
+          "sha256": "8cde94650ed3477913b425da4b1acec27a683cbca44cc73a70e3629b781e0cec",
+          "sha1": "e881534cf8b3b58e52859c3ecee8c6b68082b296",
+          "md5": "a8c420c8adfb587a1bb8b5cea18cb784"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "slocker",
+          "version": {
+            "requires": "0.2.12"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "slocker-android-0.2.12.jar",
+          "url": "slocker-android-0.2.12.jar",
+          "size": 20854,
+          "sha512": "f3549157b254793fad6021411322aa87bd37d36e94c0aa3dc256994554f9d424be5ef53d25b946e4f0e0aa34d744393269aaac79ca700691ab5b4f158da29840",
+          "sha256": "8cde94650ed3477913b425da4b1acec27a683cbca44cc73a70e3629b781e0cec",
+          "sha1": "e881534cf8b3b58e52859c3ecee8c6b68082b296",
+          "md5": "a8c420c8adfb587a1bb8b5cea18cb784"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "slocker-android-0.2.12-sources.jar",
+          "url": "slocker-android-0.2.12-sources.jar",
+          "size": 4563,
+          "sha512": "0dcdd1a297e1f2752b9accc7a300177bb7f230ec71fe0c47fc70bcd123935932e94c07833baf41f59fa2b91bb3527b978733b009fc2e60f1a31b5302e16a9330",
+          "sha256": "e1a0f2f321167e6f2462695c2d98df14683d3bf311e2a55de95922a9f3532b04",
+          "sha1": "6e79dba5dc3ab7bf661b489b580ed7153f63250e",
+          "md5": "b62d3cf0e77daf7e728b2d2b2cc2c97a"
+        }
+      ]
+    }
+  ]
+}
